@@ -21,7 +21,12 @@ export default function Footer() {
               <Link href="#" className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-white/20">
                 <Facebook className="h-5 w-5" />
               </Link>
-              <Link href="#" className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-white/20">
+              <Link 
+                href="https://www.instagram.com/little.scholarsschool?igsh=djFteXU5ODZueDNj" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-white/20"
+              >
                 <Instagram className="h-5 w-5" />
               </Link>
               <Link href="#" className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-white/20">
