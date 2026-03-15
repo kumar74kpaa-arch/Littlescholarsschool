@@ -1,6 +1,7 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { Phone } from "lucide-react"
 
 export default function Header() {
   return (
@@ -22,6 +23,12 @@ export default function Header() {
           <Link href="#contact" className="text-sm font-medium transition-colors hover:text-primary text-accent">Contact</Link>
         </nav>
         <div className="flex items-center gap-2">
+          <Button variant="ghost" size="sm" className="hidden lg:flex items-center gap-2 text-primary font-bold" asChild>
+            <a href="tel:+919540740386">
+              <Phone className="h-4 w-4" />
+              95407 40386
+            </a>
+          </Button>
           <Button variant="outline" className="hidden sm:inline-flex border-primary text-primary hover:bg-primary hover:text-white" asChild>
             <Link href="#contact">Enroll Now</Link>
           </Button>

@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { ScrollArea } from "@/components/ui/scroll-area"
-import { MessageCircle, X, Send, Loader2, Bot, User } from "lucide-react"
+import { MessageCircle, X, Send, Loader2, Sparkles, Bot, User } from "lucide-react"
 
 type Message = {
   role: "user" | "bot"
@@ -18,7 +18,7 @@ export default function Chatbot() {
   const [isOpen, setIsOpen] = useState(false)
   const [input, setInput] = useState("")
   const [messages, setMessages] = useState<Message[]>([
-    { role: "bot", content: "Hello! I'm Sparky, your Little Scholars assistant. How can I help you today?" }
+    { role: "bot", content: "Hello! I'm Sparkling AI, your Little Scholars assistant. How can I help you today?" }
   ])
   const [loading, setLoading] = useState(false)
   const scrollRef = useRef<HTMLDivElement>(null)
@@ -41,7 +41,7 @@ export default function Chatbot() {
       const response = await preschoolChatbotInquiry(userMsg)
       setMessages(prev => [...prev, { role: "bot", content: response }])
     } catch (error) {
-      setMessages(prev => [...prev, { role: "bot", content: "I'm sorry, I'm having trouble connecting right now. Please try again or contact us directly!" }])
+      setMessages(prev => [...prev, { role: "bot", content: "I'm sorry, I'm having trouble connecting right now. Please try again or contact us directly at 95407 40386!" }])
     } finally {
       setLoading(false)
     }
@@ -55,7 +55,7 @@ export default function Chatbot() {
           className="h-16 w-16 rounded-full bg-primary shadow-2xl transition-transform hover:scale-110"
           onClick={() => setIsOpen(true)}
         >
-          <MessageCircle className="h-8 w-8" />
+          <Sparkles className="h-8 w-8" />
         </Button>
       )}
 
@@ -63,7 +63,7 @@ export default function Chatbot() {
         <Card className="flex h-[500px] w-[350px] flex-col border-2 border-primary/20 shadow-2xl animate-in slide-in-from-bottom-4 duration-300 sm:w-[400px]">
           <CardHeader className="flex flex-row items-center justify-between border-b bg-primary py-4 text-white">
             <CardTitle className="flex items-center gap-2 font-headline text-lg">
-              <Bot className="h-6 w-6" /> Sparky AI Assistant
+              <Sparkles className="h-6 w-6" /> Sparkling AI
             </CardTitle>
             <Button 
               variant="ghost" 
@@ -114,7 +114,7 @@ export default function Chatbot() {
               className="flex w-full items-center gap-2"
             >
               <Input 
-                placeholder="Ask sparky anything..." 
+                placeholder="Ask Sparkling AI anything..." 
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 className="rounded-full border-primary/20"

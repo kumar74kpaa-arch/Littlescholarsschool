@@ -1,3 +1,4 @@
+
 import Link from "next/link"
 import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from "lucide-react"
 
@@ -63,11 +64,11 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 shrink-0" />
-                <span>+91 98765 43210</span>
+                <a href="tel:+919540740386" className="hover:text-white">+91 95407 40386</a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 shrink-0" />
-                <span>hello@littlescholars.com</span>
+                <a href="mailto:hello@littlescholars.com" className="hover:text-white">hello@littlescholars.com</a>
               </li>
             </ul>
           </div>

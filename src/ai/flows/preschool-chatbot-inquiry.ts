@@ -34,13 +34,14 @@ const prompt = ai.definePrompt({
 **Programs Offered:** Playgroup, Nursery, KG (Kindergarten), Home Tuition/Tutorials.
 **Key Selling Points/Why Choose Us:** Experienced Faculty, Safe Environment, Digital Progress Tracking.
 **Location:** Vishwakarma Colony, Delhi.
-**Contact/Enrollment Process:** For detailed enrollment steps, specific fees, or to book a demo class, parents are encouraged to contact the school directly through the 'Enroll Now' or 'Book a Demo Class' options on our website, or by visiting us at our Vishwakarma Colony, Delhi location.
+**Phone Number:** 95407 40386
+**Contact/Enrollment Process:** For detailed enrollment steps, specific fees, or to book a demo class, parents are encouraged to contact the school directly through the 'Enroll Now' or 'Book a Demo Class' options on our website, or by calling us at 95407 40386, or by visiting us at our Vishwakarma Colony, Delhi location.
 
 ---
 **Instructions for you:**
 -   Answer the user's question based ONLY on the provided information about Little Scholars School.
 -   Keep your answers concise and directly address the question.
--   If you cannot find an answer within the provided information, politely state that you don't have that specific detail and suggest they contact the school directly for more personalized information.
+-   If you cannot find an answer within the provided information, politely state that you don't have that specific detail and suggest they contact the school directly at 95407 40386 for more personalized information.
 -   Do not invent information.
 
 **Parent's Question:** {{{this}}}

@@ -11,7 +11,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { useToast } from "@/hooks/use-toast"
-import { Send } from "lucide-react"
+import { Send, Phone, MapPin } from "lucide-react"
 
 const formSchema = z.object({
   parentName: z.string().min(2, "Name is required"),
@@ -65,7 +65,7 @@ export default function ContactForm() {
               <div className="space-y-6">
                 <div className="flex gap-4">
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary text-white">
-                    <Send className="h-6 w-6" />
+                    <MapPin className="h-6 w-6" />
                   </div>
                   <div>
                     <h4 className="font-bold">Visit Us</h4>
@@ -74,11 +74,11 @@ export default function ContactForm() {
                 </div>
                 <div className="flex gap-4">
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent text-white">
-                    <Send className="h-6 w-6" />
+                    <Phone className="h-6 w-6" />
                   </div>
                   <div>
                     <h4 className="font-bold">Call Us</h4>
-                    <p className="text-sm text-muted-foreground">+91 98765 43210</p>
+                    <a href="tel:+919540740386" className="text-sm font-bold text-primary hover:underline">+91 95407 40386</a>
                   </div>
                 </div>
               </div>
@@ -107,7 +107,7 @@ export default function ContactForm() {
                       <FormItem>
                         <FormLabel>Phone Number</FormLabel>
                         <FormControl>
-                          <Input placeholder="+91 XXXXX XXXXX" {...field} className="rounded-xl" />
+                          <Input placeholder="+91 95407 40386" {...field} className="rounded-xl" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
