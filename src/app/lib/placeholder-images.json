@@ -4,7 +4,7 @@
     {
       "id": "hero-preschool",
       "description": "Happy children playing at Little Scholars School",
-      "imageUrl": "/3.jpg",
+      "imageUrl": "https://picsum.photos/seed/preschool/800/600",
       "imageHint": "preschool kids"
     },
     {

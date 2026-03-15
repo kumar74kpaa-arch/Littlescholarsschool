@@ -20,7 +20,6 @@ export default function Hero() {
               Nurturing <span className="text-primary">Curiosity</span>,<br />
               Building <span className="text-accent">Bright Futures</span>
             </h1>
-            <h2 className="sr-only">Little Scholars School</h2>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground lg:mx-0">
               Where playful learning meets professional excellence. Little Scholars School offers a safe and engaging environment for your little ones to grow, learn, and excel.
             </p>
@@ -34,14 +33,15 @@ export default function Hero() {
             </div>
           </div>
           <div className="relative flex-1">
-            <div className="relative z-10 overflow-hidden rounded-[2.5rem] shadow-2xl shadow-primary/30 ring-8 ring-white">
+            <div className="relative z-10 overflow-hidden rounded-[2.5rem] shadow-2xl shadow-primary/30 ring-8 ring-white bg-white">
               <Image
-                src={heroImage?.imageUrl || "/3.jpg"}
+                src={heroImage?.imageUrl || "https://picsum.photos/seed/preschool/800/600"}
                 alt={heroImage?.description || "Little Scholars School"}
                 width={800}
                 height={600}
                 className="aspect-[4/3] object-cover"
                 priority
+                data-ai-hint="preschool kids"
               />
             </div>
             {/* Playful shapes */}
