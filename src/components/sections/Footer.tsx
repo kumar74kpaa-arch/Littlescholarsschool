@@ -12,7 +12,7 @@ export default function Footer() {
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-white font-headline text-xl font-bold text-primary">
                 LS
               </div>
-              <span className="font-headline text-2xl font-bold">Little Scholars</span>
+              <span className="font-headline text-2xl font-bold">Little Scholars School</span>
             </div>
             <p className="text-primary-foreground/80 leading-relaxed">
               Empowering the next generation of leaders through play, exploration, and professional educational support at Little Scholars School.
