@@ -1,4 +1,3 @@
-
 import Header from "@/components/sections/Header"
 import Hero from "@/components/sections/Hero"
 import Programs from "@/components/sections/Programs"
@@ -8,7 +7,6 @@ import ActivitySuggestor from "@/components/sections/ActivitySuggestor"
 import ContactForm from "@/components/sections/ContactForm"
 import LocationMap from "@/components/sections/LocationMap"
 import Footer from "@/components/sections/Footer"
-import Chatbot from "@/components/sections/Chatbot"
 
 export default function Home() {
   return (
@@ -24,7 +22,6 @@ export default function Home() {
         <LocationMap />
       </main>
       <Footer />
-      <Chatbot />
     </div>
   )
 }
