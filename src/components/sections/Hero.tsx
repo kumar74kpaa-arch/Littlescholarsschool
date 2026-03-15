@@ -35,7 +35,7 @@ export default function Hero() {
           <div className="relative flex-1">
             <div className="relative z-10 overflow-hidden rounded-[2.5rem] shadow-2xl shadow-primary/30 ring-8 ring-white bg-white">
               <Image
-                src={heroImage?.imageUrl || "https://picsum.photos/seed/preschool/800/600"}
+                src={heroImage?.imageUrl || "/3.jpg"}
                 alt={heroImage?.description || "Little Scholars School"}
                 width={800}
                 height={600}
@@ -44,7 +44,6 @@ export default function Hero() {
                 data-ai-hint="preschool kids"
               />
             </div>
-            {/* Playful shapes */}
             <div className="absolute -bottom-6 -left-6 -z-10 h-32 w-32 rounded-full bg-secondary opacity-50 blur-2xl" />
             <div className="absolute -right-6 -top-6 -z-10 h-32 w-32 rounded-full bg-accent opacity-30 blur-2xl" />
           </div>

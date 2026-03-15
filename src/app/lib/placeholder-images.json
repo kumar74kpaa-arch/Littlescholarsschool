@@ -3,8 +3,8 @@
   "placeholderImages": [
     {
       "id": "hero-preschool",
-      "description": "Happy children playing at Little Scholars School",
-      "imageUrl": "https://picsum.photos/seed/preschool/800/600",
+      "description": "Welcome to Little Scholars School",
+      "imageUrl": "/3.jpg",
       "imageHint": "preschool kids"
     },
     {
@@ -33,39 +33,87 @@
     },
     {
       "id": "gallery-1",
-      "description": "School art exhibition",
-      "imageUrl": "https://picsum.photos/seed/gallery1/600/400",
-      "imageHint": "kids art"
+      "description": "School Activities",
+      "imageUrl": "/1.jpg",
+      "imageHint": "kids school"
     },
     {
       "id": "gallery-2",
-      "description": "Outdoor sports day activities",
-      "imageUrl": "https://picsum.photos/seed/gallery2/600/400",
-      "imageHint": "kids sports"
+      "description": "Creative Learning",
+      "imageUrl": "/2.jpg",
+      "imageHint": "kids learning"
     },
     {
       "id": "gallery-3",
-      "description": "Children celebrating a birthday party",
-      "imageUrl": "https://picsum.photos/seed/gallery3/600/400",
-      "imageHint": "birthday party"
+      "description": "Joyful Moments",
+      "imageUrl": "/3.jpg",
+      "imageHint": "happy kids"
     },
     {
       "id": "gallery-4",
-      "description": "Science experiment demonstration",
-      "imageUrl": "https://picsum.photos/seed/gallery4/600/400",
-      "imageHint": "kids science"
+      "description": "Discovery Class",
+      "imageUrl": "/4.jpg",
+      "imageHint": "kids discovery"
     },
     {
       "id": "gallery-5",
-      "description": "Music and dance class",
-      "imageUrl": "https://picsum.photos/seed/gallery5/600/400",
-      "imageHint": "kids music"
+      "description": "Art and Craft",
+      "imageUrl": "/5.jpg",
+      "imageHint": "kids art"
     },
     {
       "id": "gallery-6",
-      "description": "Garden exploration and planting",
-      "imageUrl": "https://picsum.photos/seed/gallery6/600/400",
-      "imageHint": "kids gardening"
+      "description": "Outdoor Play",
+      "imageUrl": "/6.jpg",
+      "imageHint": "kids outdoor"
+    },
+    {
+      "id": "gallery-7",
+      "description": "Group Activities",
+      "imageUrl": "/7.jpg",
+      "imageHint": "kids group"
+    },
+    {
+      "id": "gallery-8",
+      "description": "Science Fun",
+      "imageUrl": "/8.jpg",
+      "imageHint": "kids science"
+    },
+    {
+      "id": "gallery-9",
+      "description": "Music Time",
+      "imageUrl": "/9.jpg",
+      "imageHint": "kids music"
+    },
+    {
+      "id": "gallery-10",
+      "description": "Storytelling",
+      "imageUrl": "/10.jpg",
+      "imageHint": "kids story"
+    },
+    {
+      "id": "gallery-11",
+      "description": "Skill Building",
+      "imageUrl": "/11.jpg",
+      "imageHint": "kids skills"
+    },
+    {
+      "id": "gallery-12",
+      "description": "Preschool Life",
+      "imageUrl": "/12.jpg",
+      "imageHint": "preschool life"
+    },
+    {
+      "id": "gallery-13",
+      "description": "Classroom Fun",
+      "imageUrl": "/13.jpg",
+      "imageHint": "classroom kids"
+    },
+    {
+      "id": "gallery-14",
+      "description": "Graduation Preparation",
+      "imageUrl": "/14.jpg",
+      "imageHint": "kids graduation"
     }
   ]
 }
