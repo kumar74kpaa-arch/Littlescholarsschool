@@ -1,3 +1,4 @@
+
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
@@ -21,7 +22,7 @@ export default function Hero() {
             </h1>
             <h2 className="sr-only">Little Scholars School</h2>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground lg:mx-0">
-              Where playful learning meets professional excellence. Little Scholars Preschool & Tutorials offers a safe and engaging environment for your little ones to grow, learn, and excel.
+              Where playful learning meets professional excellence. Little Scholars School offers a safe and engaging environment for your little ones to grow, learn, and excel.
             </p>
             <div className="flex flex-col items-center gap-4 pt-4 sm:flex-row sm:justify-center lg:justify-start">
               <Button size="lg" className="h-14 px-8 text-lg font-bold shadow-lg shadow-primary/20 transition-transform hover:scale-105" asChild>
@@ -35,12 +36,12 @@ export default function Hero() {
           <div className="relative flex-1">
             <div className="relative z-10 overflow-hidden rounded-[2.5rem] shadow-2xl shadow-primary/30 ring-8 ring-white">
               <Image
-                src={heroImage?.imageUrl || "https://picsum.photos/seed/preschool/800/600"}
-                alt={heroImage?.description || "Happy kids"}
+                src={heroImage?.imageUrl || "/3.jpg"}
+                alt={heroImage?.description || "Little Scholars School"}
                 width={800}
                 height={600}
                 className="aspect-[4/3] object-cover"
-                data-ai-hint="preschool kids"
+                priority
               />
             </div>
             {/* Playful shapes */}

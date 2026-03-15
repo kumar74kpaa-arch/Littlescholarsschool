@@ -1,3 +1,4 @@
+
 import Link from "next/link"
 import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from "lucide-react"
 
@@ -14,7 +15,7 @@ export default function Footer() {
               <span className="font-headline text-2xl font-bold">Little Scholars</span>
             </div>
             <p className="text-primary-foreground/80 leading-relaxed">
-              Empowering the next generation of leaders through play, exploration, and professional educational support in Vishwakarma Colony.
+              Empowering the next generation of leaders through play, exploration, and professional educational support at Little Scholars School.
             </p>
             <div className="flex gap-4">
               <Link href="#" className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-white/20">

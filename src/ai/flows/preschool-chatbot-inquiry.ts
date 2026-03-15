@@ -1,6 +1,7 @@
+
 'use server';
 /**
- * @fileOverview An AI-powered chatbot that answers common questions about Little Scholars Preschool & Tutorials.
+ * @fileOverview An AI-powered chatbot that answers common questions about Little Scholars School.
  *
  * - preschoolChatbotInquiry - A function that handles parent inquiries.
  * - PreschoolChatbotInquiryInput - The input type for the preschoolChatbotInquiry function.
@@ -12,7 +13,7 @@ import {z} from 'genkit';
 
 const PreschoolChatbotInquiryInputSchema = z
   .string()
-  .describe('The question from a prospective parent about Little Scholars Preschool & Tutorials.');
+  .describe('The question from a prospective parent about Little Scholars School.');
 export type PreschoolChatbotInquiryInput = z.infer<typeof PreschoolChatbotInquiryInputSchema>;
 
 const PreschoolChatbotInquiryOutputSchema = z
@@ -24,12 +25,12 @@ const prompt = ai.definePrompt({
   name: 'preschoolChatbotInquiryPrompt',
   input: {schema: PreschoolChatbotInquiryInputSchema},
   output: {schema: PreschoolChatbotInquiryOutputSchema},
-  prompt: `You are an AI-powered chatbot for "Little Scholars Preschool & Tutorials". Your purpose is to provide instant, helpful, and concise answers to prospective parents' common questions about the preschool's programs, facilities, and enrollment process.
+  prompt: `You are an AI-powered chatbot for "Little Scholars School". Your purpose is to provide instant, helpful, and concise answers to prospective parents' common questions about the school's programs, facilities, and enrollment process.
 
 ---
-**Little Scholars Preschool & Tutorials Information:**
+**Little Scholars School Information:**
 
-**Name:** Little Scholars Preschool & Tutorials
+**Name:** Little Scholars School
 **Programs Offered:** Playgroup, Nursery, KG (Kindergarten), Home Tuition/Tutorials.
 **Key Selling Points/Why Choose Us:** Experienced Faculty, Safe Environment, Digital Progress Tracking.
 **Location:** Vishwakarma Colony, Delhi.
@@ -37,7 +38,7 @@ const prompt = ai.definePrompt({
 
 ---
 **Instructions for you:**
--   Answer the user's question based ONLY on the provided information about Little Scholars Preschool & Tutorials.
+-   Answer the user's question based ONLY on the provided information about Little Scholars School.
 -   Keep your answers concise and directly address the question.
 -   If you cannot find an answer within the provided information, politely state that you don't have that specific detail and suggest they contact the school directly for more personalized information.
 -   Do not invent information.

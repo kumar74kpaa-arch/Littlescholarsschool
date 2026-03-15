@@ -3,8 +3,8 @@
   "placeholderImages": [
     {
       "id": "hero-preschool",
-      "description": "Happy children playing in a colorful preschool classroom",
-      "imageUrl": "https://picsum.photos/seed/preschool-hero/1200/600",
+      "description": "Happy children playing at Little Scholars School",
+      "imageUrl": "/3.jpg",
       "imageHint": "preschool kids"
     },
     {
