@@ -1,4 +1,3 @@
-
 'use server';
 /**
  * @fileOverview An AI-powered chatbot that answers common questions about Little Scholars School.
@@ -56,7 +55,7 @@ const preschoolChatbotInquiryFlow = ai.defineFlow(
   },
   async input => {
     const {output} = await prompt(input);
-    return output!;
+    return output ?? "I'm sorry, I'm having trouble processing that right now. Please call us directly at 95407 40386!";
   }
 );
 
