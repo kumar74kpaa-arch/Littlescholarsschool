@@ -1,0 +1,71 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-preschool",
+      "description": "Happy children playing in a colorful preschool classroom",
+      "imageUrl": "https://picsum.photos/seed/preschool-hero/1200/600",
+      "imageHint": "preschool kids"
+    },
+    {
+      "id": "program-playgroup",
+      "description": "Toddlers playing with sensory toys",
+      "imageUrl": "https://picsum.photos/seed/playgroup/400/300",
+      "imageHint": "toddlers play"
+    },
+    {
+      "id": "program-nursery",
+      "description": "Children sitting in a circle for story time",
+      "imageUrl": "https://picsum.photos/seed/nursery/400/300",
+      "imageHint": "nursery school"
+    },
+    {
+      "id": "program-kg",
+      "description": "Young students practicing writing and numbers",
+      "imageUrl": "https://picsum.photos/seed/kindergarten/400/300",
+      "imageHint": "kindergarten learning"
+    },
+    {
+      "id": "program-tuition",
+      "description": "A teacher providing one-on-one help to a child",
+      "imageUrl": "https://picsum.photos/seed/tuition/400/300",
+      "imageHint": "child tutoring"
+    },
+    {
+      "id": "gallery-1",
+      "description": "School art exhibition",
+      "imageUrl": "https://picsum.photos/seed/gallery1/600/400",
+      "imageHint": "kids art"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Outdoor sports day activities",
+      "imageUrl": "https://picsum.photos/seed/gallery2/600/400",
+      "imageHint": "kids sports"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Children celebrating a birthday party",
+      "imageUrl": "https://picsum.photos/seed/gallery3/600/400",
+      "imageHint": "birthday party"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Science experiment demonstration",
+      "imageUrl": "https://picsum.photos/seed/gallery4/600/400",
+      "imageHint": "kids science"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Music and dance class",
+      "imageUrl": "https://picsum.photos/seed/gallery5/600/400",
+      "imageHint": "kids music"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Garden exploration and planting",
+      "imageUrl": "https://picsum.photos/seed/gallery6/600/400",
+      "imageHint": "kids gardening"
+    }
+  ]
+}
