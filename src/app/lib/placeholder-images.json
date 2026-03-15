@@ -4,7 +4,7 @@
     {
       "id": "hero-preschool",
       "description": "Welcome to Little Scholars School",
-      "imageUrl": "/3.jpg",
+      "imageUrl": "/images/3.jpg",
       "imageHint": "preschool kids"
     },
     {
@@ -34,85 +34,85 @@
     {
       "id": "gallery-1",
       "description": "School Activities",
-      "imageUrl": "/1.jpg",
+      "imageUrl": "/images/1.jpg",
       "imageHint": "kids school"
     },
     {
       "id": "gallery-2",
       "description": "Creative Learning",
-      "imageUrl": "/2.jpg",
+      "imageUrl": "/images/2.jpg",
       "imageHint": "kids learning"
     },
     {
       "id": "gallery-3",
       "description": "Joyful Moments",
-      "imageUrl": "/3.jpg",
+      "imageUrl": "/images/3.jpg",
       "imageHint": "happy kids"
     },
     {
       "id": "gallery-4",
       "description": "Discovery Class",
-      "imageUrl": "/4.jpg",
+      "imageUrl": "/images/4.jpg",
       "imageHint": "kids discovery"
     },
     {
       "id": "gallery-5",
       "description": "Art and Craft",
-      "imageUrl": "/5.jpg",
+      "imageUrl": "/images/5.jpg",
       "imageHint": "kids art"
     },
     {
       "id": "gallery-6",
       "description": "Outdoor Play",
-      "imageUrl": "/6.jpg",
+      "imageUrl": "/images/6.jpg",
       "imageHint": "kids outdoor"
     },
     {
       "id": "gallery-7",
       "description": "Group Activities",
-      "imageUrl": "/7.jpg",
+      "imageUrl": "/images/7.jpg",
       "imageHint": "kids group"
     },
     {
       "id": "gallery-8",
       "description": "Science Fun",
-      "imageUrl": "/8.jpg",
+      "imageUrl": "/images/8.jpg",
       "imageHint": "kids science"
     },
     {
       "id": "gallery-9",
       "description": "Music Time",
-      "imageUrl": "/9.jpg",
+      "imageUrl": "/images/9.jpg",
       "imageHint": "kids music"
     },
     {
       "id": "gallery-10",
       "description": "Storytelling",
-      "imageUrl": "/10.jpg",
+      "imageUrl": "/images/10.jpg",
       "imageHint": "kids story"
     },
     {
       "id": "gallery-11",
       "description": "Skill Building",
-      "imageUrl": "/11.jpg",
+      "imageUrl": "/images/11.jpg",
       "imageHint": "kids skills"
     },
     {
       "id": "gallery-12",
       "description": "Preschool Life",
-      "imageUrl": "/12.jpg",
+      "imageUrl": "/images/12.jpg",
       "imageHint": "preschool life"
     },
     {
       "id": "gallery-13",
       "description": "Classroom Fun",
-      "imageUrl": "/13.jpg",
+      "imageUrl": "/images/13.jpg",
       "imageHint": "classroom kids"
     },
     {
       "id": "gallery-14",
       "description": "Graduation Preparation",
-      "imageUrl": "/14.jpg",
+      "imageUrl": "/images/14.jpg",
       "imageHint": "kids graduation"
     }
   ]
