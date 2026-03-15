@@ -1,3 +1,4 @@
+
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
@@ -40,7 +41,6 @@ export default function Hero() {
                 height={600}
                 className="aspect-[4/3] object-cover"
                 priority
-                data-ai-hint="preschool kids"
               />
             </div>
             <div className="absolute -bottom-6 -left-6 -z-10 h-32 w-32 rounded-full bg-secondary opacity-50 blur-2xl" />

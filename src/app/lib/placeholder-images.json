@@ -1,3 +1,4 @@
+
 {
   "placeholderImages": [
     {
@@ -9,25 +10,25 @@
     {
       "id": "program-playgroup",
       "description": "Toddlers playing with sensory toys",
-      "imageUrl": "https://picsum.photos/seed/playgroup/400/300",
+      "imageUrl": "/images/1.jpg",
       "imageHint": "toddlers play"
     },
     {
       "id": "program-nursery",
       "description": "Children sitting in a circle for story time",
-      "imageUrl": "https://picsum.photos/seed/nursery/400/300",
+      "imageUrl": "/images/2.jpg",
       "imageHint": "nursery school"
     },
     {
       "id": "program-kg",
       "description": "Young students practicing writing and numbers",
-      "imageUrl": "https://picsum.photos/seed/kindergarten/400/300",
+      "imageUrl": "/images/4.jpg",
       "imageHint": "kindergarten learning"
     },
     {
       "id": "program-tuition",
       "description": "A teacher providing one-on-one help to a child",
-      "imageUrl": "https://picsum.photos/seed/tuition/400/300",
+      "imageUrl": "/images/5.jpg",
       "imageHint": "child tutoring"
     },
     {

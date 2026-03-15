@@ -47,11 +47,10 @@ export default function Programs() {
               <Card key={program.id} className="group overflow-hidden transition-all hover:-translate-y-2 hover:shadow-xl">
                 <div className="relative h-48 w-full overflow-hidden">
                   <Image
-                    src={img?.imageUrl || "https://picsum.photos/400/300"}
+                    src={img?.imageUrl || `/images/${program.id.split('-')[1]}.jpg`}
                     alt={program.title}
                     fill
                     className="object-cover transition-transform group-hover:scale-110"
-                    data-ai-hint={img?.imageHint}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                   <span className="absolute bottom-4 left-4 rounded-full bg-secondary px-3 py-1 text-xs font-bold text-secondary-foreground">
