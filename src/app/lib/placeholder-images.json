@@ -1,10 +1,11 @@
+
 {
   "placeholderImages": [
     {
       "id": "hero-preschool",
       "description": "Welcome to Little Scholars School",
       "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/toppers-coaching-centre-vishwakarma-colony-delhi-tutorials-i25906bihc-250.jpg",
-      "imageHint": "preschool kids"
+      "imageHint": "preschool entrance"
     },
     {
       "id": "program-playgroup",
@@ -32,87 +33,75 @@
     },
     {
       "id": "gallery-1",
-      "description": "School Activities",
-      "imageUrl": "/images/1.jpg",
-      "imageHint": "kids school"
+      "description": "Toppers Coaching Centre - View 1",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/toppers-coaching-centre-vishwakarma-colony-delhi-tutorials-pjjvcn9m0m-250.jpg",
+      "imageHint": "coaching centre"
     },
     {
       "id": "gallery-2",
-      "description": "Creative Learning",
-      "imageUrl": "/images/2.jpg",
-      "imageHint": "kids learning"
+      "description": "Little Scholars Preschool - Classroom",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/little-scholars-preschool-vishwakarma-colony-delhi-tutorials-nrsqf8b82n-250.jpg",
+      "imageHint": "preschool classroom"
     },
     {
       "id": "gallery-3",
-      "description": "Joyful Moments",
-      "imageUrl": "/images/3.jpg",
-      "imageHint": "happy kids"
+      "description": "Educational Environment - View 3",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/toppers-coaching-centre-vishwakarma-colony-delhi-tutorials-610v1je1gx-250.jpg",
+      "imageHint": "learning space"
     },
     {
       "id": "gallery-4",
-      "description": "Discovery Class",
-      "imageUrl": "/images/4.jpg",
-      "imageHint": "kids discovery"
+      "description": "Toppers Coaching Centre - View 4",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/toppers-coaching-centre-vishwakarma-colony-delhi-tutorials-nelr4muvch-250.jpg",
+      "imageHint": "student desk"
     },
     {
       "id": "gallery-5",
-      "description": "Art and Craft",
-      "imageUrl": "/images/5.jpg",
-      "imageHint": "kids art"
+      "description": "Little Scholars Preschool - Play Area",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/little-scholars-preschool-vishwakarma-colony-delhi-tutorials-jtdzqv1svq-250.jpg",
+      "imageHint": "kids playing"
     },
     {
       "id": "gallery-6",
-      "description": "Outdoor Play",
-      "imageUrl": "/images/6.jpg",
-      "imageHint": "kids outdoor"
+      "description": "Little Scholars Preschool - Entrance",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/little-scholars-preschool-vishwakarma-colony-delhi-tutorials-lxm3ea8h6k-250.jpg",
+      "imageHint": "school entrance"
     },
     {
       "id": "gallery-7",
-      "description": "Group Activities",
-      "imageUrl": "/images/7.jpg",
-      "imageHint": "kids group"
+      "description": "Interactive Learning Sessions",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/little-scholars-preschool-vishwakarma-colony-delhi-tutorials-tqiavtpc7j-250.jpg",
+      "imageHint": "teaching child"
     },
     {
       "id": "gallery-8",
-      "description": "Science Fun",
-      "imageUrl": "/images/8.jpg",
-      "imageHint": "kids science"
+      "description": "Little Scholars - Happy Learners",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/little-scholars-preschool-vishwakarma-colony-delhi-tutorials-alupj2kza2-250.jpg",
+      "imageHint": "happy student"
     },
     {
       "id": "gallery-9",
-      "description": "Music Time",
-      "imageUrl": "/images/9.jpg",
-      "imageHint": "kids music"
+      "description": "Preschool Facilities",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/little-scholars-preschool-vishwakarma-colony-delhi-tutorials-2hbchhxxl5-250.jpg",
+      "imageHint": "school building"
     },
     {
       "id": "gallery-10",
-      "description": "Storytelling",
-      "imageUrl": "/images/10.jpg",
-      "imageHint": "kids story"
+      "description": "Vibrant Classrooms",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/little-scholars-preschool-vishwakarma-colony-delhi-tutorials-81pitfoxk3-250.jpg",
+      "imageHint": "school room"
     },
     {
       "id": "gallery-11",
-      "description": "Skill Building",
-      "imageUrl": "/images/11.jpg",
-      "imageHint": "kids skills"
+      "description": "Toppers Coaching Center Excellence",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/toppers-coaching-centre-vishwakarma-colony-delhi-tutorials-x00ba1atwq-250.jpg",
+      "imageHint": "study group"
     },
     {
       "id": "gallery-12",
-      "description": "Preschool Life",
-      "imageUrl": "/images/12.jpg",
-      "imageHint": "preschool life"
-    },
-    {
-      "id": "gallery-13",
-      "description": "Classroom Fun",
-      "imageUrl": "/images/13.jpg",
-      "imageHint": "classroom kids"
-    },
-    {
-      "id": "gallery-14",
-      "description": "Graduation Preparation",
-      "imageUrl": "/images/14.jpg",
-      "imageHint": "kids graduation"
+      "description": "Learning Journey at Little Scholars",
+      "imageUrl": "https://images.jdmagicbox.com/v2/comp/delhi/c2/011pxx11.xx11.170801123907.k8c2/catalogue/little-scholars-preschool-vishwakarma-colony-delhi-tutorials-tbqdyj0tx1-250.jpg",
+      "imageHint": "child learning"
     }
   ]
 }
