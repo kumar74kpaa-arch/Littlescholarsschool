@@ -1,4 +1,3 @@
-
 import Link from "next/link"
 import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from "lucide-react"
 
@@ -41,7 +40,7 @@ export default function Footer() {
               <li><Link href="#programs" className="hover:text-white">Our Programs</Link></li>
               <li><Link href="#about" className="hover:text-white">Why Choose Us</Link></li>
               <li><Link href="#gallery" className="hover:text-white">Photo Gallery</Link></li>
-              <li><Link href="#activity" className="hover:text-white">Activity Suggester</Link></li>
+              <li><Link href="#contact" className="hover:text-white">Contact Us</Link></li>
             </ul>
           </div>
 

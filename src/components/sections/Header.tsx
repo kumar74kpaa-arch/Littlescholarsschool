@@ -1,4 +1,3 @@
-
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Phone } from "lucide-react"
@@ -19,7 +18,6 @@ export default function Header() {
           <Link href="#programs" className="text-sm font-medium transition-colors hover:text-primary">Programs</Link>
           <Link href="#about" className="text-sm font-medium transition-colors hover:text-primary">About Us</Link>
           <Link href="#gallery" className="text-sm font-medium transition-colors hover:text-primary">Gallery</Link>
-          <Link href="#activity" className="text-sm font-medium transition-colors hover:text-primary">AI Activities</Link>
           <Link href="#contact" className="text-sm font-medium transition-colors hover:text-primary text-accent">Contact</Link>
         </nav>
         <div className="flex items-center gap-2">
