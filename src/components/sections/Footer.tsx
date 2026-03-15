@@ -1,4 +1,3 @@
-
 import Link from "next/link"
 import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from "lucide-react"
 
@@ -69,7 +68,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-10 text-center text-sm text-primary-foreground/60">
-          <p>© {new Date().getFullYear()} Little Scholars Hub. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Little Scholars School. All rights reserved.</p>
         </div>
       </div>
     </footer>

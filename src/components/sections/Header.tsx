@@ -1,4 +1,3 @@
-
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 
@@ -11,7 +10,7 @@ export default function Header() {
             LS
           </div>
           <span className="hidden font-headline text-xl font-bold text-primary sm:inline-block">
-            Little Scholars Hub
+            Little Scholars School
           </span>
         </div>
         <nav className="hidden items-center gap-6 md:flex">

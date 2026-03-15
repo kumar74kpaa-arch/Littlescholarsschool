@@ -1,4 +1,3 @@
-
 import Image from "next/image"
 import { PlaceHolderImages } from "@/app/lib/placeholder-images"
 
@@ -11,7 +10,7 @@ export default function Gallery() {
         <div className="mb-16 text-center">
           <h2 className="mb-4 font-headline text-3xl font-bold text-primary sm:text-4xl">School Life Gallery</h2>
           <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
-            Glimpses into the joyful learning moments at Little Scholars Hub.
+            Glimpses into the joyful learning moments at Little Scholars School.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">

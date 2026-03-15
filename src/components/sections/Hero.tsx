@@ -1,4 +1,3 @@
-
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
@@ -14,12 +13,13 @@ export default function Hero() {
         <div className="flex flex-col items-center gap-12 lg:flex-row">
           <div className="flex-1 space-y-6 text-center lg:text-left">
             <div className="inline-block rounded-full bg-secondary/20 px-4 py-1.5 text-sm font-bold text-primary ring-1 ring-inset ring-secondary/20">
-              Welcome to Little Scholars Hub
+              Welcome to Little Scholars School
             </div>
             <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-6xl">
               Nurturing <span className="text-primary">Curiosity</span>,<br />
               Building <span className="text-accent">Bright Futures</span>
             </h1>
+            <h2 className="sr-only">Little Scholars School</h2>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground lg:mx-0">
               Where playful learning meets professional excellence. Little Scholars Preschool & Tutorials offers a safe and engaging environment for your little ones to grow, learn, and excel.
             </p>

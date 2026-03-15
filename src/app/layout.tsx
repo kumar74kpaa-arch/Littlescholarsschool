@@ -1,10 +1,9 @@
-
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Little Scholars Hub | Preschool & Tutorials',
+  title: 'Little Scholars School | Preschool & Tutorials',
   description: 'High-quality early education and tutorials in Vishwakarma Colony, Delhi.',
 };
 
